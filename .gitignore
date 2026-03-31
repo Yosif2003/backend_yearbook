@@ -1,0 +1,23 @@
+# Entorno virtual
+venv/
+.env/
+.venv/
+env/
+
+# Archivos compilados
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Distribución / builds
+build/
+dist/
+*.egg-info/
+
+# Logs
+*.log
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
